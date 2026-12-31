@@ -1,0 +1,16 @@
+{
+  "name": "yt_music",
+  "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["mode", "query"],
+    "properties": {
+      "mode": {"type": "string", "enum": ["song", "artist", "stop", "pause", "resume"]},
+      "query": {"type": "string"}
+    }
+  },
+  "run": {
+    "profile": "yt_music",
+    "timeout": 15
+  }
+}

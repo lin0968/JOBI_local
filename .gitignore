@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+
+# 從安裝版取得的執行環境與推論引擎
+_internal/
+engine/
+*.exe
+
+# 模型、使用者資料（含聲紋）與打包產物
+models/
+models_backup/
+data/
+dist/
+build/

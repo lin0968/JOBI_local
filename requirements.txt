@@ -1,0 +1,21 @@
+# LocalChat（九嗶 JOBI）二次開發相依套件
+# 建議環境：Windows x64 + Python 3.12.10（與打包執行檔 _internal\python312.dll 一致）
+
+# GUI 與音訊 / 攝影機（Qt 6.12.0）
+PySide6==6.12.0
+
+# 音訊訊號與聲紋特徵向量運算
+numpy==2.5.5
+
+# 本機喚醒詞偵測 (KWS)、語音活動偵測 (Silero VAD)、聲紋辨識 (3D-Speaker) 與語音合成 (MeloTTS)
+sherpa-onnx==2.0.3
+
+# 中文喚醒詞轉拼音（聲母 / 帶調韻母）
+pypinyin==0.55.0
+
+# --- 以下為選用項目（非主程式打包必備） ---
+# 若需重新打包成 LocalChat.exe，請取消下一行註解並執行 pyinstaller LocalChat.spec
+# pyinstaller>=6.0
+
+# 若需使用 skills\yt_music 音樂播放技能，目標 Python 環境需具備 yt-dlp（詳見 skills\yt_music\tool.json）
+# yt-dlp
